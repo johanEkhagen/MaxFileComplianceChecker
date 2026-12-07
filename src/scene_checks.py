@@ -85,7 +85,7 @@ class SceneAnalyzer:
             return layers.count > 0
 
         except Exception:
-            return False
+            return None
 
     @staticmethod
     def count_layer_zero():
