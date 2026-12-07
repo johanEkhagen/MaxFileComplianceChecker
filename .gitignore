@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Visual Studio projekt file
+/workspace.code-workspace
+
+# Other
+/src/run.py
